@@ -1,6 +1,7 @@
 # tranzit-2.0-reimagined
 A reimagination project for BO2's Tranzit Zombies Map.
 Original sloppy code made in early 2021, replacefunc functionality added in late 2024, mod support in 2025. GSC code is still really badly written, try not to copy and look instead to "Warmer Days BO2 Tranzit Revamped" Sources or "City of Mars Nuketown Reimagined" Mod instead.
+
 // Our discord group: https://discord.gg/8bzK5Hu
 
 // FEATURES //
