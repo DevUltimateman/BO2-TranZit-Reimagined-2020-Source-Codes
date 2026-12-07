@@ -1,0 +1,7 @@
+>game,T6
+>type,fastfile
+>name,mod
+
+script,scripts/zm/zm_transit/transit_reimagined_og_updated_clients.gsc
+script,scripts/zm/zm_transit/transit_reimagined_og_updated_fxs.gsc
+script,scripts/zm/zm_transit/transit_reimagined_og_updated_lava.gsc

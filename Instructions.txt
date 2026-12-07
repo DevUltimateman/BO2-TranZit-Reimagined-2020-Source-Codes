@@ -2,4 +2,12 @@
 // Instructions for installing tranzit 2.0
 // Original Tranzit Reimagined 2020 Version
 // Patched to support r4524 on Plutonium
-// Drag scripts & images folders to your storage\t6\
+// Patched to support r6000+ mod loading
+
+
+//MOD INSTALL:
+//Unzip the file.
+//Make "Tranzit Reimagined 2020 Folder inside of your plutonium t6 mods folder.
+//Paste mod.ff, mod.json & fsbv_movetoModInsideOfTranzitModFolder.iwd inside of your newly created "Tranzit Reimagined 2020 Folder" thats located inside of your mods folder.
+
+//Load the mod from t6 mod list from main menu.
